@@ -23,7 +23,8 @@ def prog(p,k,t):
 def prox(p,k,t):
     x=p[k];b=t['b']
     arte=f'''<div class="clip"><video src="{b}{p['video']}" poster="{b}{p['imagen']}" muted loop playsinline preload="metadata" width="960" height="600" aria-label="{e(x['video'])}"></video><button class="pausa" data-p="{t['pausa']}" data-r="{t['repr']}">{t['pausa']}</button></div>''' if 'video' in p else f'<img src="{b}{p["dibujo"]}" alt="" width="640" height="400">'
-    return f'''<div class="prox" style="background:{p['fondo']};color:{p['tinta']}">{arte}<h3>{e(p['nombre'])}</h3><p><b>{e(x['titulo'])}.</b> {e(x['texto'])}</p><span>{e(x['estado'])}</span></div>'''
+    nom=f'<img src="{b}{p["logo"]}" alt="{e(p["nombre"])}" width="1590" height="380">' if 'logo' in p else e(p['nombre'])
+    return f'''<div class="prox" style="background:{p['fondo']};color:{p['tinta']}">{arte}<h3>{nom}</h3><p><b>{e(x['titulo'])}.</b> {e(x['texto'])}</p><span>{e(x['estado'])}</span></div>'''
 for k,t in T.items():
     b=t['b']
     o=f'''<!DOCTYPE html>

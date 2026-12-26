@@ -58,8 +58,8 @@
     "nombre": "Sivelta Motion",
     "video": "img/motion.mp4",
     "imagen": "img/motion.jpg",
-    "fondo": "#ffc93c",
-    "tinta": "#0b0f1a",
+    "fondo": "#04382f",
+    "tinta": "#ffffff",
     "es": {
       "titulo": "Visuales para shows",
       "texto": "50 escenas que siguen el ritmo de la canción, con tus colores y tu logo, para la pantalla del show o para grabarlas en video.",
@@ -71,7 +71,8 @@
       "texto": "50 scenes that follow the beat of the song, with your colors and logo, for the stage screen or to record as video.",
       "estado": "In the works",
       "video": "Six visual scenes moving to the beat of the music"
-    }
+    },
+    "logo": "marca/motion/logo-horizontal.svg"
   },
   {
     "nombre": "Sivelta Studio",
