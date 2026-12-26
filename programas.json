@@ -1,0 +1,31 @@
+[
+  {
+    "nombre": "Sivelta Lyrics",
+    "carpeta": "lyrics",
+    "logo": "lyrics/img/logo.svg",
+    "video": "lyrics/img/demo.mp4",
+    "imagen": "lyrics/img/demo.jpg",
+    "fondo": "#0b0f1a",
+    "boton": "#8a2be2",
+    "es": {
+      "titulo": "Tu canción, convertida en lyric video",
+      "texto": "Escucha la canción, ubica cada palabra en su momento y la anima. Vos corregís el texto, elegís un estilo y creás el video.",
+      "datos": [["50 estilos", "de letra animada"], ["5 idiomas", "de detección automática"], ["MP4", "en 720p o 1080p"]],
+      "ver": "Conocer Sivelta Lyrics",
+      "descarga": "La descarga abre pronto",
+      "descargar": "Descargar para Windows",
+      "nota": "Para Windows de 64 bits. Podés usarlo gratis, con marca de agua.",
+      "video": "Muestra de estilos de video creados con Sivelta Lyrics"
+    },
+    "en": {
+      "titulo": "Your song, turned into a lyric video",
+      "texto": "It listens to the song, places every word at the right moment and animates it. You correct the text, pick a style and export the video.",
+      "datos": [["50 styles", "of animated lyrics"], ["5 languages", "detected automatically"], ["MP4", "in 720p or 1080p"]],
+      "ver": "Discover Sivelta Lyrics",
+      "descarga": "Download opens soon",
+      "descargar": "Download for Windows",
+      "nota": "For 64-bit Windows. Free to use, with a watermark. The app itself is in Spanish.",
+      "video": "Sample of video styles made with Sivelta Lyrics"
+    }
+  }
+]
