@@ -1,7 +1,7 @@
 # Página web de Sivelta
 
 - Página general: `index.html` (español) y `en/index.html` (inglés). No se editan a mano: salen de `armar.py`.
-- `programas.json`: lista de programas. Para sumar uno, agregá otro bloque y ejecutá `python3 armar.py`.
+- `programas.json`: lista de programas. Los que tienen `carpeta` llevan sección y enlace; los demás aparecen como próximos. Después de cambiarla: `python3 armar.py`.
 - `marca/`: logo general de Sivelta.
 - `lyrics/`: página de Sivelta Lyrics.
   - `lyrics/datos.js`: enlace de descarga, enlaces de pago y correo de soporte. Lo usan las dos páginas. Mientras estén vacíos, los botones dicen «pronto».

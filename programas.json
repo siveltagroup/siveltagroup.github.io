@@ -10,7 +10,20 @@
     "es": {
       "titulo": "Tu canción, convertida en lyric video",
       "texto": "Escucha la canción, ubica cada palabra en su momento y la anima. Vos corregís el texto, elegís un estilo y creás el video.",
-      "datos": [["50 estilos", "de letra animada"], ["5 idiomas", "de detección automática"], ["MP4", "en 720p o 1080p"]],
+      "datos": [
+        [
+          "50 estilos",
+          "de letra animada"
+        ],
+        [
+          "5 idiomas",
+          "de detección automática"
+        ],
+        [
+          "MP4",
+          "en 720p o 1080p"
+        ]
+      ],
       "ver": "Conocer Sivelta Lyrics",
       "descarga": "La descarga abre pronto",
       "descargar": "Descargar para Windows",
@@ -20,12 +33,60 @@
     "en": {
       "titulo": "Your song, turned into a lyric video",
       "texto": "It listens to the song, places every word at the right moment and animates it. You correct the text, pick a style and export the video.",
-      "datos": [["50 styles", "of animated lyrics"], ["5 languages", "detected automatically"], ["MP4", "in 720p or 1080p"]],
+      "datos": [
+        [
+          "50 styles",
+          "of animated lyrics"
+        ],
+        [
+          "5 languages",
+          "detected automatically"
+        ],
+        [
+          "MP4",
+          "in 720p or 1080p"
+        ]
+      ],
       "ver": "Discover Sivelta Lyrics",
       "descarga": "Download opens soon",
       "descargar": "Download for Windows",
       "nota": "For 64-bit Windows. Free to use, with a watermark. The app itself is in Spanish.",
       "video": "Sample of video styles made with Sivelta Lyrics"
+    }
+  },
+  {
+    "nombre": "Sivelta Motion",
+    "video": "img/motion.mp4",
+    "imagen": "img/motion.jpg",
+    "fondo": "#ffc93c",
+    "tinta": "#0b0f1a",
+    "es": {
+      "titulo": "Visuales para shows",
+      "texto": "50 escenas que siguen el ritmo de la canción, con tus colores y tu logo, para la pantalla del show o para grabarlas en video.",
+      "estado": "En preparación",
+      "video": "Seis escenas de visuales que se mueven al ritmo de la música"
+    },
+    "en": {
+      "titulo": "Visuals for live shows",
+      "texto": "50 scenes that follow the beat of the song, with your colors and logo, for the stage screen or to record as video.",
+      "estado": "In the works",
+      "video": "Six visual scenes moving to the beat of the music"
+    }
+  },
+  {
+    "nombre": "Sivelta Studio",
+    "dibujo": "img/studio.svg",
+    "fondo": "#d3122a",
+    "tinta": "#ffffff",
+    "es": {
+      "titulo": "Edición de video para redes",
+      "texto": "Un editor pensado para quienes crean contenido para redes sociales.",
+      "estado": "En preparación"
+    },
+    "en": {
+      "titulo": "Video editing for social media",
+      "texto": "An editor designed for people who make content for social media.",
+      "estado": "In the works"
     }
   }
 ]
