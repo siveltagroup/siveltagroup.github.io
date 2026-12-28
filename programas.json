@@ -55,6 +55,61 @@
     }
   },
   {
+    "nombre": "Sivelta Studio",
+    "carpeta": "studio",
+    "logo": "studio/img/logo.svg",
+    "video": "studio/img/demo.mp4",
+    "imagen": "studio/img/demo.jpg",
+    "fondo": "#141111",
+    "boton": "#d3122a",
+    "es": {
+      "titulo": "Anuncios, recaps y videos para redes",
+      "texto": "Elegís una plantilla, cargás tus videos y los cortes caen en el ritmo de la música. Con vista previa de cada efecto antes de usarlo.",
+      "datos": [
+        [
+          "300 transiciones",
+          "y 300 filtros"
+        ],
+        [
+          "12 plantillas",
+          "y las que guardes vos"
+        ],
+        [
+          "MP4",
+          "en 720p, 1080p o 4K"
+        ]
+      ],
+      "ver": "Conocer Sivelta Studio",
+      "descarga": "La descarga abre pronto",
+      "descargar": "Descargar para Windows",
+      "nota": "Para Windows de 64 bits. Podés usarlo gratis, con marca de agua.",
+      "video": "Tres videos verticales editados con Sivelta Studio"
+    },
+    "en": {
+      "titulo": "Ads, recaps and videos for social media",
+      "texto": "Pick a template, load your clips and the cuts land on the beat of the music. Preview every effect before you use it.",
+      "datos": [
+        [
+          "300 transitions",
+          "and 300 filters"
+        ],
+        [
+          "12 templates",
+          "plus the ones you save"
+        ],
+        [
+          "MP4",
+          "in 720p, 1080p or 4K"
+        ]
+      ],
+      "ver": "Discover Sivelta Studio",
+      "descarga": "Download opens soon",
+      "descargar": "Download for Windows",
+      "nota": "For 64-bit Windows. Free to use, with a watermark. The app itself is in Spanish.",
+      "video": "Three vertical videos edited with Sivelta Studio"
+    }
+  },
+  {
     "nombre": "Sivelta Motion",
     "video": "img/motion.mp4",
     "imagen": "img/motion.jpg",
@@ -73,22 +128,5 @@
       "video": "Six visual scenes moving to the beat of the music"
     },
     "logo": "marca/motion/logo-horizontal.svg"
-  },
-  {
-    "nombre": "Sivelta Studio",
-    "dibujo": "img/studio.svg",
-    "fondo": "#d3122a",
-    "tinta": "#ffffff",
-    "es": {
-      "titulo": "Edición de video para redes",
-      "texto": "Un editor pensado para quienes crean contenido para redes sociales.",
-      "estado": "En preparación"
-    },
-    "en": {
-      "titulo": "Video editing for social media",
-      "texto": "An editor designed for people who make content for social media.",
-      "estado": "In the works"
-    },
-    "logo": "marca/studio/logo-horizontal-mono-blanco.svg"
   }
 ]

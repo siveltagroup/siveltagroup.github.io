@@ -6,4 +6,5 @@
 - `lyrics/`: página de Sivelta Lyrics.
   - `lyrics/datos.js`: enlace de descarga, enlaces de pago y correo de soporte. Lo usan las dos páginas. Mientras estén vacíos, los botones dicen «pronto».
   - `lyrics/armar.py`: textos en español e inglés. Después de cambiarlos: `cd lyrics && python3 armar.py`.
+- `studio/`: página de Sivelta Studio. Tiene los mismos archivos: `datos.js` y `armar.py`.
 - `condiciones.html` y `en/terms.html`: llevan de las direcciones viejas a las nuevas.

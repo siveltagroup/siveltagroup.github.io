@@ -4,19 +4,19 @@ import json,html
 P=json.load(open('programas.json'));e=html.escape
 WEB='https://siveltagroup.github.io/';REPO='https://github.com/siveltagroup/siveltagroup.github.io/issues'
 T={
-'es':dict(b='',otra='en/',on='English',ol='en',title='Sivelta: programas para creación audiovisual',desc='Programas para crear lyric videos, visuales para shows y contenido para redes. Conocé Sivelta Lyrics y lo que viene.',
- nav=['Programas','Contacto'],h1='Programas para creación audiovisual',lead='Lyric videos, visuales para shows y contenido para redes. Sivelta Lyrics es el primero; Motion y Studio están en camino.',ir='Ver los programas',
- pausa='Pausar video',repr='Reproducir video',mas='Próximos programas',
- con='¿Tenés una pregunta o una idea?',conp='Contanos qué necesitás o qué programa te gustaría usar.',escr='Escribinos en GitHub',leg=('lyrics/condiciones.html','Condiciones y privacidad de Sivelta Lyrics')),
-'en':dict(b='../',otra='../',on='Español',ol='es',title='Sivelta: apps for audiovisual creation',desc='Apps for making lyric videos, live show visuals and social media content. Meet Sivelta Lyrics and see what is next.',
- nav=['Apps','Contact'],h1='Apps for audiovisual creation',lead='Lyric videos, live show visuals and social media content. Sivelta Lyrics is the first; Motion and Studio are on the way.',ir='See the apps',
+'es':dict(b='',otra='en/',on='English',ol='en',title='Sivelta: programas para creación audiovisual',desc='Programas para crear lyric videos, visuales para shows y contenido para redes. Conocé Sivelta Lyrics, Sivelta Studio y lo que viene.',
+ nav=['Programas','Contacto'],h1='Programas para creación audiovisual',lead='Lyric videos, visuales para shows y contenido para redes. Ya están Sivelta Lyrics y Sivelta Studio; Motion viene en camino.',ir='Ver los programas',
+ pausa='Pausar video',repr='Reproducir video',mas='Próximo programa',
+ con='¿Tenés una pregunta o una idea?',conp='Contanos qué necesitás o qué programa te gustaría usar.',escr='Escribinos en GitHub',leg=[('lyrics/condiciones.html','Condiciones y privacidad de Sivelta Lyrics'),('studio/condiciones.html','Condiciones y privacidad de Sivelta Studio')]),
+'en':dict(b='../',otra='../',on='Español',ol='es',title='Sivelta: apps for audiovisual creation',desc='Apps for making lyric videos, live show visuals and social media content. Meet Sivelta Lyrics, Sivelta Studio and see what is next.',
+ nav=['Apps','Contact'],h1='Apps for audiovisual creation',lead='Lyric videos, live show visuals and social media content. Sivelta Lyrics and Sivelta Studio are here; Motion is on the way.',ir='See the apps',
  pausa='Pause video',repr='Play video',mas='Coming next',
- con='Do you have a question or an idea?',conp='Tell us what you need, or which app you would like to use.',escr='Write to us on GitHub',leg=('lyrics/en/terms.html','Sivelta Lyrics terms and privacy'))}
+ con='Do you have a question or an idea?',conp='Tell us what you need, or which app you would like to use.',escr='Write to us on GitHub',leg=[('lyrics/en/terms.html','Sivelta Lyrics terms and privacy'),('studio/en/terms.html','Sivelta Studio terms and privacy')])}
 def prog(p,k,t):
     b,x=t['b'],p[k];url=b+p['carpeta']+('/' if k=='es' else '/en/')
     datos=''.join(f'<li><b>{e(a)}</b> {e(c)}</li>' for a,c in x['datos'])
     return f'''<article style="--f:{p['fondo']};--b:{p['boton']}"><div class="an"><div class="info"><img src="{b}{p['logo']}" alt="{e(p['nombre'])}" width="1590" height="380"><h2>{e(x['titulo'])}</h2><p>{e(x['texto'])}</p>
-<div class="fila"><a class="bot" href="{url}">{e(x['ver'])}</a><a class="bot l" data-e="descarga" data-t="{e(x['descargar'])}" aria-disabled="true">{e(x['descarga'])}</a></div><p class="chico">{e(x['nota'])}</p></div>
+<div class="fila"><a class="bot" href="{url}">{e(x['ver'])}</a><a class="bot l" data-e="descarga{"" if p["carpeta"]=="lyrics" else "-"+p["carpeta"]}" data-t="{e(x['descargar'])}" aria-disabled="true">{e(x['descarga'])}</a></div><p class="chico">{e(x['nota'])}</p></div>
 <div class="vid"><video src="{b}{p['video']}" poster="{b}{p['imagen']}" muted loop playsinline preload="metadata" width="1120" height="630" aria-label="{e(x['video'])}"></video><button class="pausa" data-p="{t['pausa']}" data-r="{t['repr']}">{t['pausa']}</button></div>
 <ul>{datos}</ul></div></article>
 '''
@@ -39,8 +39,8 @@ for k,t in T.items():
 <main><section id="programas">{''.join(prog(p,k,t) for p in P if 'carpeta' in p)}</section>
 <section class="mas"><h2 class="an">{t['mas']}</h2><div>{''.join(prox(p,k,t) for p in P if 'carpeta' not in p)}</div></section>
 <section class="con" id="contacto"><div class="an"><div><h2>{t['con']}</h2><p>{t['conp']}</p></div><a class="bot" data-contacto href="{REPO}">{t['escr']}</a></div></section></main>
-<footer><div class="an"><img src="{b}marca/logo-horizontal-fondo-claro.svg" alt="Sivelta" width="1554" height="380"><a href="{b}{t['leg'][0]}">{t['leg'][1]}</a></div></footer>
-<script src="{b}lyrics/datos.js"></script><script src="{b}lyrics/pagina.js"></script><script src="{b}sivelta.js"></script></body></html>
+<footer><div class="an"><img src="{b}marca/logo-horizontal-fondo-claro.svg" alt="Sivelta" width="1554" height="380">{''.join(f'<a href="{b}{u}">{n}</a>' for u,n in t['leg'])}</div></footer>
+<script src="{b}lyrics/datos.js"></script><script src="{b}lyrics/pagina.js"></script><script src="{b}studio/datos.js"></script><script>/* la descarga de Studio sale de sus propios datos */{{const u=window.SIVELTA.descarga;if(/^https:\\/\\//.test(u))document.querySelectorAll('[data-e="descarga-studio"]').forEach(a=>{{a.href=u;a.removeAttribute('aria-disabled');a.textContent=a.dataset.t}})}}</script><script src="{b}sivelta.js"></script></body></html>
 '''
     open(('' if k=='es' else 'en/')+'index.html','w').write(o)
 # Direcciones viejas de las condiciones de Lyrics
