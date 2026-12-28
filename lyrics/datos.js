@@ -1,6 +1,6 @@
 // Descarga, pagos y contacto. Nada de esto es secreto.
 window.SIVELTA={
-  descarga:'',                                   // enlace directo al instalador
+  descarga:'https://github.com/siveltagroup/siveltagroup.github.io/releases/download/lyrics-v1.4.0/Instalar-Sivelta-Lyrics.exe', // enlace directo al instalador
   // Los botones «Comprar» se encienden solos cuando Polar dice que esta organización ya puede cobrar.
   organizacion:'18e25698-e3dd-4bb0-a013-650d9d54dc2b',
   enlaces:{
