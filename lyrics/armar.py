@@ -7,7 +7,7 @@ T={
  title='Sivelta Lyrics: hacé lyric videos con tu canción',desc='Programa para Windows que detecta los tiempos de la letra, la anima con 50 estilos y crea un MP4 listo para publicar.',
  nav=['Cómo funciona','Estilos','Precios','Preguntas'],
  h1='Tu canción, convertida en lyric video',lead='Sivelta Lyrics escucha la canción, ubica cada palabra en su momento y la anima. Vos corregís el texto, elegís un estilo y creás el video.',
- dl='La descarga abre pronto',dl2='Descargar para Windows',ver='Ver los 50 estilos',req='Windows de 64 bits. Podés usarlo gratis, con marca de agua.',cerr='Estamos preparando la descarga y las compras.',
+ dl='La descarga abre pronto',dl2='Descargar para Windows',ver='Ver los 50 estilos',req='Windows de 64 bits. Podés usarlo gratis, con marca de agua.',cerr='Las compras abren pronto.',
  pausa='Pausar video',repr='Reproducir video',vid='Muestra de ocho estilos de video creados con Sivelta Lyrics',
  ed='Corregís el texto sin volver a marcar los tiempos',app='Editor de Sivelta Lyrics: vista previa, línea de tiempo con cada palabra y lista de frases',
  pasos=[('Cargás la canción','MP3, WAV, M4A o un video con sonido.'),('Detecta la letra','En español, inglés, portugués, italiano o francés. Si una palabra salió mal, cambiás solo el texto.'),('Ajustás las notas largas','Estirá una palabra en la línea de tiempo hasta donde la sostenés cantando.'),('Creás el MP4','En 720p o 1080p, para YouTube, Reels, TikTok o un post cuadrado.')],
@@ -21,13 +21,14 @@ T={
  ('¿La detección de la letra es perfecta?','No siempre. Con música muy fuerte, coros o voces procesadas puede equivocarse. Por eso podés corregir el texto, mover cada palabra o marcar los tiempos con la barra espaciadora.'),
  ('¿Puedo seguir un proyecto otro día o en otra computadora?','Sí. El proyecto se guarda en un archivo .sivelta con la canción, la letra, las fotos y la tipografía.'),
  ('¿Puedo publicar y monetizar mis videos?','Los videos que creás son tuyos. Vos te ocupás de tener los derechos de la canción, la letra y las imágenes que uses.'),
+ ('Windows me avisa que no conoce el programa. ¿Qué hago?','El instalador todavía no tiene firma digital, por eso aparece el aviso. Descargalo solo desde esta página, tocá «Más información» y después «Ejecutar de todas formas».'),
  ('¿Funciona en Mac o en el celular?','Por ahora solo en Windows de 64 bits.')],
  sop='Soporte',sopl='Escribinos en GitHub'),
 'en':dict(gen='../../en/',genn='All Sivelta apps',lang='en',base='../',otra='../',on='Español',leg='terms.html',legn='Terms and privacy',
  title='Sivelta Lyrics: make lyric videos from your song',desc='Windows app that detects the timing of your lyrics, animates them in 50 styles and exports an MP4 ready to post.',
  nav=['How it works','Styles','Pricing','Questions'],
  h1='Your song, turned into a lyric video',lead='Sivelta Lyrics listens to the song, places every word at the right moment and animates it. You correct the text, pick a style and export the video.',
- dl='Download opens soon',dl2='Download for Windows',ver='See the 50 styles',req='64-bit Windows. Free to use, with a watermark. The app itself is in Spanish.',cerr='We are getting the download and purchases ready.',
+ dl='Download opens soon',dl2='Download for Windows',ver='See the 50 styles',req='64-bit Windows. Free to use, with a watermark. The app itself is in Spanish.',cerr='Purchases open soon.',
  pausa='Pause video',repr='Play video',vid='Sample of eight video styles made with Sivelta Lyrics',
  ed='Fix the text without timing it all again',app='Sivelta Lyrics editor: preview, a timeline with every word, and the list of lines',
  pasos=[('Load your song','MP3, WAV, M4A or a video with sound.'),('It detects the lyrics','In Spanish, English, Portuguese, Italian or French. If a word is wrong, you only change the text.'),('Adjust the long notes','Stretch a word on the timeline for as long as you hold it.'),('Export the MP4','In 720p or 1080p, for YouTube, Reels, TikTok or a square post.')],
@@ -41,6 +42,7 @@ T={
  ('Is lyric detection perfect?','Not always. Loud music, backing vocals or processed voices can confuse it. That is why you can correct the text, move each word or tap the timing with the space bar.'),
  ('Can I continue a project later or on another computer?','Yes. The project is saved as a .sivelta file with the song, lyrics, photos and font.'),
  ('Can I publish and monetize my videos?','The videos you make are yours. You are responsible for having the rights to the song, lyrics and images you use.'),
+ ('Windows says it does not recognize the app. What do I do?','The installer is not digitally signed yet, which is why the warning appears. Download it only from this page, click “More info” and then “Run anyway”.'),
  ('Does it run on Mac or phones?','For now it only runs on 64-bit Windows.')],
  sop='Support',sopl='Write to us on GitHub')}
 LEG={
@@ -50,14 +52,14 @@ LEG={
 ('Tus videos','Los videos que creás son tuyos. Tenés que contar con los derechos de la música, la letra, las fotos y las tipografías que uses.'),
 ('Uso del programa','No está permitido revender las claves ni distribuir copias modificadas del programa. El programa se entrega como está: la detección de la letra puede tener errores, así que revisá el video antes de publicarlo.'),
 ('Privacidad','Tus canciones, fotos, videos y proyectos quedan en tu computadora. El programa se conecta a internet para tres cosas: descargar el lector de voz desde Hugging Face, comprobar tu clave con Polar y, solo si lo activás con tu propia clave, enviar el texto de la letra a Claude, de Anthropic, para crear dibujos. El programa no incluye publicidad ni estadísticas de uso.'),
-('Esta página','No usa cookies ni herramientas de seguimiento. Está alojada en GitHub Pages, que puede registrar la dirección IP de las visitas por seguridad.')],
+('Esta página','No usa cookies ni herramientas de seguimiento. Le consulta a Polar si las compras están abiertas. Está alojada en GitHub Pages, que puede registrar la dirección IP de las visitas por seguridad.')],
 'en':[('What you buy','A license to use Sivelta Lyrics without a watermark on up to two computers. The monthly and yearly plans renew automatically until you cancel. The lifetime plan is paid once and includes every 1.x version.'),
 ('Payments','Payments are processed by Polar, which appears as the seller on your invoice and calculates taxes. Sivelta never sees or stores your card details.'),
 ('Cancellations and refunds','You can cancel your subscription at any time; it stays active until the end of the period you paid for. If the app does not work on your computer, write to us within 14 days of purchase and we will refund you.'),
 ('Your videos','The videos you make are yours. You must have the rights to the music, lyrics, photos and fonts you use.'),
 ('Using the app','You may not resell license keys or distribute modified copies of the app. The app is provided as is: lyric detection can make mistakes, so check your video before publishing it.'),
 ('Privacy','Your songs, photos, videos and projects stay on your computer. The app goes online for three things: to download the speech reader from Hugging Face, to check your key with Polar and, only if you turn it on with your own key, to send the text of the lyrics to Claude, by Anthropic, to create drawings. The app has no ads and no usage tracking.'),
-('This website','It uses no cookies or tracking tools. It is hosted on GitHub Pages, which may log visitor IP addresses for security.')]}
+('This website','It uses no cookies or tracking tools. It asks Polar whether purchases are open. It is hosted on GitHub Pages, which may log visitor IP addresses for security.')]}
 e=html.escape
 def cab(t,titulo,desc):
     b=t['base'];return f'''<!DOCTYPE html>
